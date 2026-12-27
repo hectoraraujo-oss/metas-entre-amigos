@@ -6,7 +6,7 @@ Cada etapa termina en algo que se abre en un celular. No se pasa a la siguiente 
 Todavía es la web, y casi todo sirve también para la app.
 - [ ] Hector corrige el modo de prueba.
 - [x] Base de prueba en Supabase, comprobada (2026-12-26).
-- [ ] Publicar la web, con [ENCENDER.md](../ENCENDER.md).
+- [x] Web publicada con la base de prueba (2026-12-26).
 - [ ] Base limpia para el grupo.
 - [ ] Una foto subida, validada y borrada entre un iPhone y un Android reales.
 - [ ] El grupo juega al menos dos semanas. **[P]**

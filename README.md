@@ -4,6 +4,8 @@ Cada quien pone su meta, sube una foto cuando la cumple y el grupo la valida. Ra
 
 App web instalable, para iPhone y Android. El nombre es provisional.
 
+**Abrirla:** https://hectoraraujo-oss.github.io/metas-entre-amigos/ (base de prueba, los datos se pueden borrar)
+
 ## Préndela
 
 Hace falta Node 24.

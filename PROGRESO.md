@@ -3,7 +3,7 @@
 Última actualización: 2026-12-26.
 
 ## Qué está vivo
-La app completa corre en la compu de Hector en modo de prueba, con las ocho pantallas del bosquejo, Ajustes y la entrada. Las cuatro entregas del plan (foto, semana, cartas, retos) están construidas. Desde el 2026-12-26 hay un proyecto de Supabase **de prueba** (plan gratis, Ohio) y la app de esta compu abre con él; con `?demo` al final de la dirección abre el modo de prueba. No hay sitio publicado ni base para el grupo. El código está en git, solo en la compu de Hector.
+La app completa corre en la compu de Hector en modo de prueba, con las ocho pantallas del bosquejo, Ajustes y la entrada. Las cuatro entregas del plan (foto, semana, cartas, retos) están construidas. Desde el 2026-12-26 hay un proyecto de Supabase **de prueba** (plan gratis, Ohio) y la app de esta compu abre con él; con `?demo` al final de la dirección abre el modo de prueba. El sitio está en https://hectoraraujo-oss.github.io/metas-entre-amigos/ y usa esa misma base de prueba. Todavía no hay base para el grupo. El código está en GitHub, público. Cada cambio en `main` corre las pruebas y se publica solo.
 
 Tutorial de nueve pasos después del registro (`src/screens/Tutorial.tsx`). Si cambia una regla que explica, se cambia también ahí.
 
@@ -20,7 +20,7 @@ Tutorial de nueve pasos después del registro (`src/screens/Tutorial.tsx`). Si c
 
 ## Qué sigue
 1. Hector juega el modo de prueba y corrige.
-2. Publicar el sitio con la base de prueba, para abrirla en celulares (`docs/ENCENDER.md`, paso 3).
+2. Crear la base limpia para el grupo cuando pasen los celulares.
 3. Prueba en un iPhone y un Android antes de invitar al grupo.
 4. Pasar a app: plan en `docs/app/`. Todavía no empieza.
 
