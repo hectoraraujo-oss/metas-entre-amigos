@@ -1,0 +1,35 @@
+/* Sin anidar: Safari no lo entiende hasta 16.5. */
+.s-racha h1 { margin-top: 8px; font-size: 3rem; } .s-racha h1, .s-racha h2, .s-racha p { overflow-wrap: anywhere; } .s-racha .cero { margin: 0; }
+.s-racha a.btn { text-decoration: none; } .s-racha .pic + .btn { margin-top: 14px; }
+.s-racha.nadie { display: grid; justify-items: center; text-align: center; gap: 14px; padding-top: 12vh; } .s-racha.nadie .bug { width: 140px; }
+.s-racha .plan { margin-top: 8px; color: var(--soft); } .s-racha .plan b { color: var(--text); font-weight: 800; }
+
+.s-racha .scene { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: end; margin-top: 12px; border-bottom: 6px solid var(--line); }
+.s-racha .pile { display: grid; justify-items: center; } .s-racha .pile .fig { width: 84px; margin-bottom: -4px; animation: racha-sway 1.8s ease-in-out infinite; } .s-racha .fig .bug { width: 100%; } .s-racha .pile .z { display: none; }
+@keyframes racha-sway { 0%, 100% { transform: translateX(14px) rotate(9deg); } 50% { transform: translateX(20px) rotate(15deg); } }
+.s-racha .stack-b { width: 88px; display: flex; flex-direction: column-reverse; gap: 2px; }
+.s-racha .stack-b i { height: calc(var(--alto) / var(--n) - 2px); background: var(--c); border-radius: 4px; transform: translateX(calc(var(--i) / var(--n) * 18px + var(--k) * 3px)) rotate(calc(var(--k) * 1.6deg)); transition: transform .6s var(--pop); }
+.s-racha .fixed .stack-b i { transform: none; } .s-racha .fixed .pile .fig { animation: bob 2.6s ease-in-out infinite; }
+.s-racha .fallen .stack-b i { transform: translate(calc(var(--k) * 60px), 120px) rotate(calc(var(--k) * 70deg)); opacity: 0; transition: transform .8s cubic-bezier(.5, 0, 1, .6), opacity .8s; transition-delay: calc((var(--n) - var(--i)) * 25ms); }
+.s-racha .fallen .pile .fig { transform: translateY(var(--alto)); animation: racha-drop .9s cubic-bezier(.5, 0, .8, 1); }
+@keyframes racha-drop { from { transform: none; } to { transform: translateY(var(--alto)); } }
+
+.s-racha .bubble::after { content: ""; position: absolute; left: 28px; bottom: -10px; border: 11px solid transparent; border-top-color: var(--text); border-bottom: 0; }
+.s-racha .crowd { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 18px; }
+.s-racha .crowd .bug { width: 33.3%; margin-bottom: -4px; transform-origin: 50% 100%; animation: bob 2.6s ease-in-out infinite; animation-delay: calc(var(--d, 0) * -.5s); }
+.s-racha .crowd .bug:nth-child(2) { --d: 1; } .s-racha .crowd .bug:nth-child(3) { --d: 2; } .s-racha .crowd .bug:nth-child(4) { --d: 3; } .s-racha .crowd .bug:nth-child(5) { --d: 4; } .s-racha .crowd .bug:nth-child(-n+2) { margin-bottom: -22px; }
+.s-racha .crowd .bug[data-mood=sad] { animation: racha-sob 2.4s ease-in-out infinite; animation-delay: calc(var(--d, 0) * -.5s); } @keyframes racha-sob { 0%, 60%, 100% { transform: none; } 70%, 90% { transform: scale(1.03, .95); } 80% { transform: scale(.99, 1.01); } }
+.s-racha .tear { fill: #dff4ff; stroke: var(--ink); stroke-width: 1.4; animation: racha-tear 2.4s ease-in infinite; animation-delay: calc(var(--d, 0) * -.7s); } @keyframes racha-tear { 0%, 15% { transform: none; opacity: 0; } 25% { opacity: 1; } 80% { transform: translateY(26px); opacity: 1; } 100% { transform: translateY(34px); opacity: 0; } }
+
+.s-racha section { margin-top: 28px; } .s-racha .hd { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; } .s-racha .hd span { color: var(--soft); }
+.s-racha .props { display: grid; gap: 10px; margin-top: 14px; } .s-racha .prop { background: var(--panel); border-radius: 22px; padding: 16px; border: 3px solid transparent; } .s-racha .prop .ph { margin: 0; align-items: start; } .s-racha .prop .ph p { min-width: 0; } .s-racha .prop .ph b { line-height: 1.15; }
+.s-racha .votes { display: flex; align-items: center; min-height: 34px; margin: 10px 0 0 54px; color: var(--soft); } .s-racha .votes .av { flex: none; width: 34px; margin-right: -8px; border-width: 2px; box-shadow: 0 0 0 2px var(--panel); animation: racha-voto .4s var(--pop); } .s-racha .votes .av b { font-size: .95rem; color: var(--ink); } .s-racha .votes > span:last-child { margin-left: 16px; } .s-racha .votes > .none:last-child { margin: 0; } @keyframes racha-voto { from { transform: translateY(-26px) scale(.8); } }
+.s-racha .vota { margin: 10px 0 0 54px; min-height: 44px; border: 2px solid var(--text); border-radius: 14px; background: none; font-weight: 700; padding: 4px 18px; cursor: pointer; } .s-racha .vota:hover { background: var(--line); } .s-racha .vota:active { background: var(--bg); }
+.s-racha .prop.gana { border-color: var(--pesa); } .s-racha .prop.fuera { opacity: .55; }
+
+.s-racha .deal { background: var(--pesa); color: var(--ink); border-radius: 28px; padding: 22px 20px; } .s-racha .hd + .deal { margin-top: 14px; } .s-racha .deal h2 { font-size: 2.2rem; margin: 6px 0 10px; } .s-racha .deal p { font-weight: 700; line-height: 1.3; } .s-racha .deal .btn { margin-top: 18px; background: var(--ink); color: var(--text); box-shadow: 0 var(--sh) 0 var(--pesa-d); } .s-racha .deal + .pic { margin-top: 14px; }
+.s-racha .alt { display: grid; gap: 10px; margin-top: 14px; justify-items: center; }
+.s-racha .card { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; width: 100%; min-height: 68px; text-align: left; border: 0; background: var(--panel); border-radius: 20px; padding: 12px 16px; cursor: pointer; } .s-racha .card:hover { background: var(--line); } .s-racha .card:active { background: var(--bg); } .s-racha .card:disabled { display: block; text-align: center; } .s-racha .card b { display: block; color: var(--text); font-weight: 800; } .s-racha .card span { color: var(--soft); } .s-racha .card .bug { width: 44px; }
+.s-racha .note { color: var(--soft); margin-top: 14px; font-size: .95rem; } .s-racha .alt .note { margin: 0; } .s-racha .own { display: grid; gap: 10px; margin-top: 18px; }
+.s-racha .zero { background: var(--panel); border-radius: 28px; padding: 22px 20px; } .s-racha .zero p { margin: 10px 0 0; color: var(--soft); font-size: 1.05rem; } .s-racha .zero p b { color: var(--text); } .s-racha .zero .btn { margin-top: 18px; }
+@media (max-width: 350px) { .s-racha h1 { font-size: 2.5rem; } .s-racha .scene { grid-template-columns: 100px minmax(0, 1fr); } }

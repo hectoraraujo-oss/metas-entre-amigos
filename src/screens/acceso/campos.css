@@ -1,0 +1,61 @@
+/* Controles de Acceso y Ajustes. */
+.k-campos {
+  .l { display: block; font-weight: 700; margin-bottom: 8px; }
+  .campo + .campo { margin-top: 16px; }
+  .inp { min-height: 60px; font: 700 1.25rem/1.3 var(--face); background: var(--panel); border-color: #85848d; border-radius: 18px; padding: 12px 18px; }
+  .inp:hover { border-color: var(--soft); }
+  textarea.inp { min-height: 88px; resize: none; display: block; }
+  .inp[aria-invalid=true] { border-color: var(--lapiz); }
+  .err { margin-top: 8px; }
+  .campo .chips { margin-top: 12px; }
+  .opts { display: grid; gap: 12px; }
+  .opt { position: relative; display: block; width: 100%; text-align: left; border: 3px solid transparent; border-radius: 24px; background: var(--panel); padding: 18px 64px 18px 20px; cursor: pointer; }
+  .opt b { display: block; font-size: 1.3rem; font-weight: 800; line-height: 1.15; }
+  .opt span { color: var(--soft); display: block; margin-top: 4px; }
+  .opt:hover { background: var(--line); }
+  .opt:active { background: var(--bg); }
+  .opt[aria-pressed=true] { background: var(--reloj); color: var(--ink); }
+  .opt[aria-pressed=true] span { color: var(--ink); }
+  .long .opt[aria-pressed=true], .long .chips [aria-pressed=true] { background: var(--guitarra); border-color: var(--guitarra); }
+  .ck { position: absolute; right: 18px; top: 18px; width: 30px; height: 30px; border-radius: 10px; border: 3px solid var(--soft); }
+  [aria-pressed=true] .ck { background: var(--ink); border-color: var(--ink); }
+  [aria-pressed=true] .ck::after { content: ""; position: absolute; left: 8px; top: 2px; width: 8px; height: 14px; border: solid var(--reloj); border-width: 0 3.5px 3.5px 0; transform: rotate(42deg); }
+  .slim { gap: 10px; }
+  .slim .opt { padding: 14px 64px 14px 18px; min-height: 58px; }
+  .slim .opt b { font-size: 1.15rem; }
+  .slim .ck { top: 50%; margin-top: -15px; }
+  .dial { background: var(--panel); border-radius: 28px; padding: 18px 22px 16px; }
+  .dial .num { text-align: center; font-weight: 700; color: var(--soft); }
+  .dial .num b { display: block; font-size: 6rem; line-height: 1; font-weight: 800; letter-spacing: -.05em; color: var(--reloj); }
+  .long .dial .num b { color: var(--guitarra); }
+  .ends { display: flex; justify-content: space-between; color: var(--soft); font-weight: 700; }
+  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 48px; margin: 6px 0 0; background: none; cursor: pointer; display: block; }
+  input[type=range]::-webkit-slider-runnable-track { height: 14px; border-radius: 9px; background: var(--line); }
+  input[type=range]::-moz-range-track { height: 14px; border-radius: 9px; background: var(--line); }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 38px; height: 38px; margin-top: -12px; border-radius: 50%; background: var(--reloj); border: 5px solid var(--text); }
+  input[type=range]::-moz-range-thumb { width: 28px; height: 28px; border-radius: 50%; background: var(--reloj); border: 5px solid var(--text); }
+  .long input[type=range]::-webkit-slider-thumb { background: var(--guitarra); }
+  .long input[type=range]::-moz-range-thumb { background: var(--guitarra); }
+  .days { display: grid; grid-template-columns: 64px minmax(0, 1fr) 64px; align-items: center; background: var(--panel); border-radius: 28px; padding: 18px; }
+  .days button { width: 64px; height: 64px; border-radius: 20px; border: 0; background: var(--line); font-size: 2rem; font-weight: 800; cursor: pointer; line-height: 1; }
+  .days button:hover { background: #56565f; }
+  .days button:active { background: var(--bg); }
+  .days button:disabled { opacity: .35; cursor: default; }
+  .days output { text-align: center; line-height: 1; }
+  .days output b { display: block; font-size: 6.5rem; font-weight: 800; letter-spacing: -.05em; color: var(--reloj); }
+  .days output span { color: var(--soft); font-weight: 700; }
+  .tag { display: inline-block; justify-self: start; align-self: start; background: var(--reloj); color: var(--ink); font-weight: 800; border-radius: 10px; padding: 4px 12px; margin-bottom: 10px; }
+  .tag.azul { background: var(--guitarra); }
+  .tarjeta { background: var(--panel); border-radius: 28px; padding: 18px; display: grid; gap: 14px; }
+  .clave { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; font-weight: 800; font-size: clamp(1.6rem, 8vw, 2.1rem); line-height: 1.15; letter-spacing: .06em; color: var(--reloj); }
+  .pares { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pares > * { flex: 1 1 118px; width: auto; }
+  .tarjeta .btn.quiet { background: var(--line); }
+  .tarjeta .btn.quiet:hover { background: #56565f; }
+  /* Dentro de una hoja el fondo ya es el del panel */
+  dialog .inp, dialog .dial, dialog .days, dialog .tarjeta { background: var(--bg); }
+  dialog .opt { background: var(--line); }
+  dialog .opt:hover { background: #56565f; }
+  dialog .opt[aria-pressed=true] { background: var(--reloj); }
+  dialog .long .opt[aria-pressed=true] { background: var(--guitarra); }
+}

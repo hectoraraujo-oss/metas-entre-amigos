@@ -1,0 +1,42 @@
+/* Sin anidar: Safari no lo entiende hasta 16.5. */
+.s-hoy .top { gap: 10px; } .s-hoy .top > p { line-height: 1.2; }
+.s-hoy .yo { display: flex; align-items: center; gap: 8px; flex: none; } .s-hoy .yo .coins { white-space: nowrap; } .s-hoy .yo a { border-radius: 50%; } .s-hoy .yo a:hover .av { border-color: var(--text); }
+.s-hoy h1, .s-hoy h2, .s-hoy p { overflow-wrap: anywhere; }
+
+.s-hoy .avisos { display: grid; gap: 10px; margin-top: 18px; }
+.s-hoy .aviso { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: center; width: 100%; min-height: 76px; border: 0; border-radius: 22px; padding: 10px 16px; background: var(--panel); color: var(--text); text-align: left; text-decoration: none; cursor: pointer; }
+.s-hoy .aviso:hover { background: var(--line); } .s-hoy .aviso:active { background: var(--bg); }
+.s-hoy .aviso > span { color: var(--soft); line-height: 1.25; overflow-wrap: anywhere; } .s-hoy .aviso strong { display: block; color: var(--text); font-weight: 800; font-size: 1.1rem; }
+.s-hoy .aviso.fuerte { background: var(--lapiz); } .s-hoy .aviso.fuerte > span, .s-hoy .aviso.fuerte strong { color: var(--ink); } .s-hoy .aviso.fuerte:hover { background: #ff8bba; }
+.s-hoy .tear { fill: #dff4ff; stroke: var(--ink); stroke-width: 1.4; }
+.s-hoy .recados { background: var(--panel); border-radius: 22px; padding: 16px; display: grid; gap: 14px; } .s-hoy .recados > strong { font-weight: 800; font-size: 1.1rem; } .s-hoy .recados ul { display: grid; gap: 14px; } .s-hoy .recados li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: start; } .s-hoy .recados li p:only-child { grid-column: 1 / -1; } .s-hoy .recados p { line-height: 1.3; } .s-hoy .recados p b { font-weight: 800; } .s-hoy .recados .btn { background: var(--line); }
+
+/* Torres. Las columnas miden lo mismo con una persona que con cinco; con más, la fila se desliza. */
+.s-hoy .fila { margin-bottom: 18px; } .s-hoy .floor { margin-bottom: 0; }
+.s-hoy .stage { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 24px) / 5); justify-content: center; }
+.s-hoy .t { min-width: 0; }
+.s-hoy .fila.muchos { position: relative; display: grid; grid-template-columns: max-content; margin-inline: -16px; padding-inline: 16px; padding-top: 54px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x proximity; scroll-padding-inline: 16px; overscroll-behavior-x: contain; scrollbar-width: none; } .s-hoy .fila.muchos::-webkit-scrollbar { display: none; }
+.s-hoy .fila.muchos .stage { min-height: 218px; grid-auto-columns: clamp(54px, calc((min(100vw, 440px) - 32px) / 5.5), 74px); padding-inline: 6px; }
+.s-hoy .fila.muchos .t { scroll-snap-align: center; }
+.s-hoy .fila.muchos:focus-visible { outline-offset: -3px; border-radius: 16px; }
+.s-hoy .tw { transition: height .7s var(--pop); overflow: hidden; } .s-hoy .tw .n.tres { font-size: 1.5rem; line-height: 1.25; }
+.s-hoy .tw .nm { max-width: 100%; padding-inline: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.2; }
+
+.s-hoy .subir { display: grid; gap: 14px; } .s-hoy .subir .btn small { display: block; font-size: .95rem; font-weight: 700; opacity: .8; line-height: 1.2; overflow-wrap: anywhere; } .s-hoy .subir .btn { text-align: center; }
+.s-hoy .nota { color: var(--soft); line-height: 1.3; } .s-hoy .nota b { color: var(--text); } .s-hoy .tip { margin: 0; }
+.s-hoy .otra { margin-bottom: 10px; border-left: 5px solid var(--lapiz); padding-left: 12px; line-height: 1.3; color: var(--soft); } .s-hoy .otra b { color: var(--text); font-weight: 800; }
+.s-hoy .peso { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: center; background: var(--panel); border: 3px solid var(--pesa); border-radius: 22px; padding: 12px 16px; line-height: 1.3; color: var(--soft); } .s-hoy .peso b { color: var(--text); font-weight: 800; } .s-hoy dialog .peso { background: var(--bg); }
+
+.s-hoy .invita { display: inline-flex; align-items: center; margin-top: 14px; }
+.s-hoy .solo { background: var(--panel); border-radius: 28px; padding: 22px 20px; display: grid; gap: 12px; text-align: center; margin-top: 28px; } .s-hoy .solo p { color: var(--soft); } .s-hoy .cinco { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; } .s-hoy .solo .codigo { color: var(--reloj); font-weight: 800; font-size: 1.9rem; letter-spacing: .08em; line-height: 1.1; -webkit-user-select: all; user-select: all; }
+
+.s-hoy .ph p { min-width: 0; } .s-hoy .trae { margin-bottom: 10px; } .s-hoy .trae b { color: var(--pesa); font-weight: 800; }
+.s-hoy .toca { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: none; border-radius: 28px; cursor: crosshair; text-align: left; } .s-hoy .toca:focus-visible { outline-offset: -4px; }
+.s-hoy .pic.nada { aspect-ratio: auto; min-height: 96px; display: grid; } .s-hoy .pic.nada .st { display: none; }
+.s-hoy .post + .post { margin-top: 28px; } .s-hoy .post .link { display: block; } .s-hoy .vacio { color: var(--soft); margin-top: 12px; } .s-hoy .mas { margin-top: 20px; }
+
+.s-hoy .pips i.medio { background: repeating-linear-gradient(135deg, var(--c) 0 4px, var(--line) 4px 8px); } .s-hoy .chica { color: var(--soft); font-size: .9rem; margin-top: 6px; line-height: 1.25; } .s-hoy .cnt { white-space: nowrap; }
+.s-hoy .wake p { overflow-wrap: anywhere; }
+
+.s-hoy .paso { display: grid; grid-template-columns: 64px 1fr 64px; align-items: center; text-align: center; } .s-hoy .paso button { min-height: 64px; border: 0; border-radius: 20px; background: var(--line); font-size: 2rem; font-weight: 800; line-height: 1; cursor: pointer; } .s-hoy .paso button:active { background: var(--bg); } .s-hoy .paso button:disabled { opacity: .35; cursor: default; } .s-hoy .paso b { display: block; font-size: 3.6rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; }
+@media (max-width: 350px) { .s-hoy .top { font-size: .9rem; } .s-hoy .yo .coins { padding: 6px 10px; } .s-hoy .tw .n { font-size: 1.6rem; } .s-hoy .tw .n.tres { font-size: 1.25rem; } .s-hoy .tw .u { font-size: .68rem; } }

@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "tsBuildInfoFile": "./node_modules/.tmp/node.tsbuildinfo", "target": "es2023", "lib": ["ES2023"], "module": "esnext", "moduleResolution": "bundler", "types": ["node"], "noEmit": true, "strict": true, "skipLibCheck": true, "verbatimModuleSyntax": true, "moduleDetection": "force" },
+  "include": ["vite.config.ts", "tests"]
+}

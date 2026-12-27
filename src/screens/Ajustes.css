@@ -1,0 +1,28 @@
+.s-ajustes {
+  .regresa { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding-right: 12px; color: var(--soft); font-weight: 700; text-decoration: none; }
+  .regresa:hover { color: var(--text); }
+  .regresa svg { width: 18px; }
+  h1 { margin-top: 6px; }
+  h2 { overflow-wrap: anywhere; }
+  section > h2 { margin-bottom: 14px; }
+  .chico { color: var(--soft); line-height: 1.35; }
+  .chico a { display: inline-block; padding: 10px 0; color: var(--reloj); font-weight: 700; }
+  section > .chico { margin-bottom: 14px; }
+  .centro { text-align: center; margin: 0; }
+  .cara { display: grid; justify-items: center; gap: 6px; margin-top: 24px; }
+  .cara label { display: grid; justify-items: center; gap: 8px; min-height: 44px; cursor: pointer; border-radius: 24px; }
+  .cara label:focus-within { outline: 3px solid var(--text); outline-offset: 4px; }
+  .cara .av { width: 132px; border-width: 5px; }
+  .cara .av b { font-size: 3.2rem; }
+  .cara .t { color: var(--reloj); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .cara .nm { font-weight: 800; font-size: 1.5rem; max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+  .lista { display: grid; gap: 14px; }
+  .ficha h3 { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; overflow-wrap: anywhere; }
+  .ficha dl { margin: 0; display: grid; gap: 8px; }
+  .ficha dt { color: var(--soft); font-size: .9rem; }
+  .ficha dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+  .btn.quiet.peligro { color: var(--lapiz); }
+  dialog .btn.peligro { background: var(--lapiz); color: var(--ink); }
+  dialog .link { justify-self: center; }
+  .forma .err { margin-bottom: 8px; }
+}
