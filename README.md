@@ -13,11 +13,12 @@ npm ci
 npm run dev
 ```
 
-Abre http://localhost:5188. Sin configurar nada entra en **modo de prueba**: cinco personas inventadas, las reglas reales y un botón para cambiar de persona o adelantar días. Usa una sola pestaña, porque dos traban la base de prueba.
+Abre http://localhost:5188. Sin archivo `.env` entra en **modo de prueba**: cinco personas inventadas, las reglas reales y un botón para cambiar de persona o adelantar días. Usa una sola pestaña, porque dos traban la base de prueba.
 
 | Comando | Para qué |
 |---|---|
 | `npm test` | Prueba las reglas del juego con el SQL real |
+| `npm run prueba:nube` | Prueba permisos y fotos contra la base de prueba en línea |
 | `npm run lint` | Revisa el código |
 | `npm run build` | Revisa tipos y arma la versión para publicar |
 
@@ -32,6 +33,7 @@ Abre http://localhost:5188. Sin configurar nada entra en **modo de prueba**: cin
 | Diseñar o escribir textos | [docs/DISENO.md](docs/DISENO.md) |
 | Construir una pantalla | [docs/PANTALLAS.md](docs/PANTALLAS.md) |
 | Ponerla en línea | [docs/ENCENDER.md](docs/ENCENDER.md) |
+| Pasarla a app de iPhone y Android | [docs/app/](docs/app/README.md) |
 | Saber en qué va | [PROGRESO.md](PROGRESO.md) |
 
 `CLAUDE.md` son las instrucciones para trabajarla con Claude Code.

@@ -3,7 +3,7 @@
 Última actualización: 2026-12-26.
 
 ## Qué está vivo
-La app completa corre en la compu de Hector en modo de prueba, con las ocho pantallas del bosquejo, Ajustes y la entrada. Las cuatro entregas del plan (foto, semana, cartas, retos) están construidas. No hay cuentas, base en línea ni sitio publicado. El código está en git, solo en la compu de Hector.
+La app completa corre en la compu de Hector en modo de prueba, con las ocho pantallas del bosquejo, Ajustes y la entrada. Las cuatro entregas del plan (foto, semana, cartas, retos) están construidas. Desde el 2026-12-26 hay un proyecto de Supabase **de prueba** (plan gratis, Ohio) y la app de esta compu abre con él; con `?demo` al final de la dirección abre el modo de prueba. No hay sitio publicado ni base para el grupo. El código está en git, solo en la compu de Hector.
 
 Tutorial de nueve pasos después del registro (`src/screens/Tutorial.tsx`). Si cambia una regla que explica, se cambia también ahí.
 
@@ -12,15 +12,17 @@ Tutorial de nueve pasos después del registro (`src/screens/Tutorial.tsx`). Si c
 - Recorrido en navegador a 375 y 320 px con cinco personas inventadas: entrar, subir, validar, paquete, ataque, reto, rescate, racha de todos, cierre del mes, sacar a alguien y borrarse.
 - Revisión independiente de seguridad y reglas. Catorce hallazgos corregidos (`tests/auditoria.test.ts`). Uno se dejó: los siete días limpios no tienen que ser seguidos, para no castigar a quien no contesta.
 
+- Contra Supabase real: `npm run prueba:nube` juega con tres personas inventadas, revisa permisos y fotos, y borra lo suyo. 23 de 23. También a mano, con los botones de la app.
+
 ## Sin comprobar
 - Un iPhone o un Android de verdad.
-- Supabase de verdad: `0002_fotos.sql`, los permisos del almacén y el registro anónimo nunca han corrido fuera de esta compu. Lo primero al encenderla es subir una foto, validarla y borrarla.
 - La actualización automática con la app instalada.
 
 ## Qué sigue
 1. Hector juega el modo de prueba y corrige.
-2. Encenderla: `docs/ENCENDER.md`. Las cuentas las abre él.
+2. Publicar el sitio con la base de prueba, para abrirla en celulares (`docs/ENCENDER.md`, paso 3).
 3. Prueba en un iPhone y un Android antes de invitar al grupo.
+4. Pasar a app: plan en `docs/app/`. Todavía no empieza.
 
 ## Pendientes conocidos
 - No hay notificaciones. Uno se entera al abrir la app.

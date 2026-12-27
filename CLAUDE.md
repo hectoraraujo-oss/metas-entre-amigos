@@ -5,7 +5,7 @@ App web instalable (iPhone y Android). Un grupo de amigos pone metas, sube fotos
 ## Arranca así
 1. Lee `PROGRESO.md`: qué está vivo y qué sigue.
 2. Qué es: `docs/PRODUCTO.md`. Cómo se juega: `docs/REGLAS.md`. Por qué: `docs/DECISIONES.md`. Lo que va en la app se documenta aquí, no en otro lado.
-3. Si tocas código: `docs/ARQUITECTURA.md`. Una pantalla: `docs/PANTALLAS.md` y `docs/DISENO.md`. Para publicarla: `docs/ENCENDER.md`.
+3. Si tocas código: `docs/ARQUITECTURA.md`. Una pantalla: `docs/PANTALLAS.md` y `docs/DISENO.md`. Para publicarla: `docs/ENCENDER.md`. Para pasarla a app: `docs/app/README.md`, y no se salta etapas.
 
 ## Cómo está hecha
 - **Las reglas viven en la base**, en `supabase/migrations/0001_juego.sql`. La app solo pinta `estado()` y llama acciones. Así nadie hace trampa desde su celular.

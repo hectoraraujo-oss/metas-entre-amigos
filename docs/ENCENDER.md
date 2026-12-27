@@ -5,7 +5,7 @@ La app ya corre completa en tu compu en modo de prueba. Para que cinco celulares
 ## 1. La base de datos (Supabase)
 1. Entra a supabase.com, crea tu cuenta y un proyecto nuevo. El plan gratis alcanza para la prueba. Escoge la región más cercana, en Estados Unidos.
 2. En **Authentication, Sign In / Providers** prende **Allow anonymous sign-ins**. Es lo que deja entrar a tus amigos sin correo ni contraseña.
-3. En **SQL Editor** pega y corre, en este orden, `supabase/migrations/0001_juego.sql` y `supabase/migrations/0002_fotos.sql`.
+3. En **SQL Editor** pega y corre, en este orden (Supabase avisa que borra cosas y que falta RLS; escoge **Run and enable RLS**), `supabase/migrations/0001_juego.sql` y `supabase/migrations/0002_fotos.sql`.
 4. En **Project Settings, API Keys** copia la dirección del proyecto y la llave **publishable** (o `anon`). Nunca uses la `secret` ni `service_role`: esas saltan todos los permisos.
 
 ## 2. Probarla en tu compu con la base real
@@ -14,6 +14,8 @@ Crea un archivo `.env` con lo que copiaste y corre `npm run dev`:
 VITE_SUPABASE_URL=https://....supabase.co
 VITE_SUPABASE_KEY=sb_publishable_...
 ```
+Para comprobar que la base quedó bien, corre `npm run prueba:nube`. Juega con gente inventada y borra lo suyo, menos los registros anónimos, que se quedan en Authentication, Users. **Úsalo solo en un proyecto de prueba.** El del grupo es otro proyecto, limpio.
+
 Con `?demo` al final de la dirección sigue abriendo el modo de prueba.
 
 ## 3. El sitio (GitHub Pages, como Habit Dating Sim)

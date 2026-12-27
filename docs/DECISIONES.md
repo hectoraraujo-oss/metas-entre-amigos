@@ -4,6 +4,12 @@ Qué se decidió, por qué y quién. Para cambiar una de Hector hace falta su s�
 
 Agrega las nuevas arriba, con fecha.
 
+## Por confirmar
+
+| Propuesta de Claude | Razón |
+|---|---|
+| Pasar a app con Expo y por partes, no con Capacitor ni desde cero ([app/](app/README.md)) | Reusa todo, siempre hay algo usable y compila para iPhone sin Mac |
+
 ## De Hector (2026-12-26)
 
 | Decisión | Razón |

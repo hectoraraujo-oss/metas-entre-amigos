@@ -53,4 +53,4 @@ Los errores del juego salen con código `P0001` y un mensaje listo para enseñar
 - **`estado()` trae ocho semanas de fotos.** Con más grupos o más historia habrá que partirlo.
 
 ## Sin comprobar
-Supabase real, teléfonos reales y la actualización con la app instalada. Ver [PROGRESO.md](../PROGRESO.md).
+Teléfonos reales y la actualización con la app instalada. Ver [PROGRESO.md](../PROGRESO.md).
